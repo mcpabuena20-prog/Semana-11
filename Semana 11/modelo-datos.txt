@@ -1,0 +1,24 @@
+MODELO DE DATOS - PLATAFORMA COMUNITARIA
+
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha_creacion
+- estado
+
+Propósito:
+Guardar las causas o problemáticas comunitarias registradas por los ciudadanos para facilitar su seguimiento.
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- usuario
+- fecha_apoyo
+
+Propósito:
+Registrar los apoyos que recibe cada causa y llevar un control de la participación de la comunidad.
